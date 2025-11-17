@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Gym registration form</title>
+    <style>
+        body {
+            background-color: #f3dcdc;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            width: 60%;
+            margin: auto;
+            padding: 20px;
+        }
+        table {
+            width: 100%;
+        }
+        td {
+            padding: 8px;
+            font-size: 16px;
+        }
+        input[type="text"], input[type="email"], input[type="number"], input[type="date"] {
+            width: 60%;
+            padding: 6px;
+        }
+        textarea {
+            width: 60%;
+            height: 70px;
+        }
+        select {
+            width: 200px;
+            padding: 6px;
+        }
+        .btn {
+            padding: 6px 14px;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2 style="text-align: center;">College Gym registration form</h2>
+
+    <form>
+        <table>
+
+            <tr>
+                <td>Roll no :</td>
+                <td><input type="text"></td>
+            </tr>
+
+            <tr>
+                <td>Student name :</td>
+                <td>
+                    <input type="text" placeholder="First name">
+                    <input type="text" placeholder="Last name">
+                </td>
+            </tr>
+
+            <tr>
+                <td>Father name :</td>
+                <td><input type="text"></td>
+            </tr>
+
+            <tr>
+                <td>Date of birth :</td>
+                <td>
+                    <input type="text" placeholder="Day" style="width: 60px;">
+                    <input type="text" placeholder="Month" style="width: 80px;">
+                    <input type="text" placeholder="Year" style="width: 70px;"> (DD-MM-YYYY)
+                </td>
+            </tr>
+
+            <tr>
+                <td>Mobile No :</td>
+                <td>
+                    +91 <input type="text" placeholder="Enter mobile number" style="width: 200px;">
+                </td>
+            </tr>
+
+            <tr>
+                <td>Email id :</td>
+                <td><input type="email"></td>
+            </tr>
+
+            <tr>
+                <td>Gender :</td>
+                <td>
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+                </td>
+            </tr>
+
+            <tr>
+                <td>Exercise :</td>
+                <td>
+                    <input type="checkbox"> Cardio
+                    <input type="checkbox"> Dead lift
+                    <input type="checkbox"> Strength
+                    <input type="checkbox"> Calisthenics
+                </td>
+            </tr>
+
+            <tr>
+                <td>Other activity :</td>
+                <td>
+                    <select>
+                        <option>--select from below--</option>
+                        <option>Yoga</option>
+                        <option>Running</option>
+                        <option>Meditation</option>
+                        <option>Sports</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Student photo :</td>
+                <td><input type="file"></td>
+            </tr>
+
+            <tr>
+                <td>City :</td>
+                <td><input type="text"></td>
+            </tr>
+
+            <tr>
+                <td>Address :</td>
+                <td><textarea></textarea></td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>
+                    <input type="submit" value="Submit" class="btn">
+                    <input type="reset" value="Reset" class="btn">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+</div>
+
+</body>
+</html>

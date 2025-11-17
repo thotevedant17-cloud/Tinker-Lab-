@@ -1,0 +1,58 @@
+<html>
+<head>
+    <title>Webpage</title>
+</head>
+
+<body background="C:\Users\Vedant hadge\searches\Downloads\m.jpeg">
+
+<h1>Mercedes</h1>
+
+<img src="C:\Users\Vedant hadge\searches\Downloads\ds.avif" 
+     alt="Mercedes" 
+     style="width:300px; height:300px">
+
+<h2 style="font-size:18px;">
+Mercedes-Benz is a German luxury automotive brand founded in 1926. 
+Known for its high-end passenger cars and light commercial vehicles, 
+it is a subsidiary of Mercedes-Benz Group AG (formerly Daimler AG) 
+and has a long history of innovation in the automotive industry.
+</h2>
+
+<h3>Key aspects:</h3>
+
+<h4>Luxury Vehicles:</h4>
+<p>
+Mercedes-Benz primarily focuses on producing high-end luxury vehicles, 
+including sedans, SUVs, coupés and more.
+</p>
+
+<h2>Parent Company:</h2>
+<p>
+Mercedes-Benz is a subsidiary of Mercedes-Benz Group AG, which was formerly 
+known as Daimler AG.
+</p>
+
+<h2>Global Presence:</h2>
+<p>
+Mercedes-Benz has a global presence, with a wide range of models 
+available worldwide.
+</p>
+
+<h2>Innovation:</h2>
+<p>
+The brand is known for its technological advancement and innovation 
+features in its vehicles.
+</p>
+
+<h2>Historical Significance:</h2>
+<p>
+Mercedes-Benz has a rich history, with its origins tracing back to the 
+merger of Benz & Cie. and Daimler Motoren Gesellschaft in 1926.
+</p>
+
+<a href="https://www.mercedes-benz.com/en/" target="_blank">
+Click here for more information
+</a>
+
+</body>
+</html>

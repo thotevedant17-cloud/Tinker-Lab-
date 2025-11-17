@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Programming language</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            padding: 20px;
+        }
+
+        .box {
+            background-color: #cce7f3;
+            padding: 20px;
+            margin: 10px;
+            border-radius: 4px;
+        }
+
+        h2 {
+            margin-top: 0;
+        }
+
+        a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+
+</head>
+<body>
+
+<h1>Popular Computer Language</h1>
+
+<div class="box">
+    <h2>C language</h2>
+    <p>C is a powerful general-purpose programming language used for developing operating system and compilers.</p>
+    <a href="#">learn more about C</a>
+</div>
+
+<div class="box">
+    <h2>Python</h2>
+    <p>Python is widely used in web development , automation , machine learning and more.</p>
+    <a href="#">learn more about python</a>
+</div>
+
+<div class="box">
+    <h2>Java</h2>
+    <p>Java is a platform-independent, object-oriented language commonly used for enterprise and Android apps.</p>
+    <a href="#">learn more about java</a>
+</div>
+
+<div class="box">
+    <h2>C++</h2>
+    <p>C++ is a OOP principles such as classes, objects, inheritance, polymorphism, data abstraction, and encapsulation.</p>
+    <a href="#">learn more about C++</a>
+</div>
+
+</body>
+</html>
